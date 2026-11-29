@@ -45,17 +45,17 @@
       "list": "geo.lsr",
       "url": "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geoip.dat",
       "path": "geo/geoip.dat",
-      "sha256": "d4ec4c5e5d5a38c1399964ea9fd8c94288426a3b31b483904b67819fc07f4466",
-      "size": 16503149,
-      "etag": "W/\"fbd16d-05afc612724698e9\""
+      "sha256": "9dc8e7de8db8300ce27b606f4a30632265713d2f33bcc568c0d2c44c825c8687",
+      "size": 16676025,
+      "etag": "W/\"fe74b9-f3a3cb9860475917\""
     },
     {
       "list": "geo.lsr",
       "url": "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geosite.dat",
       "path": "geo/geosite.dat",
-      "sha256": "a29f0d812db432aa61ccffc8d72fdf8f0b316dea4c95558169dc6c2b021ab6f9",
-      "size": 4357457,
-      "etag": "W/\"427d51-6f810d916dfdfa0b\""
+      "sha256": "c033f66b2e9c54ac8413a3d1805d814195fe0009e6bde5c8cd816b93f931bc01",
+      "size": 4353757,
+      "etag": "W/\"426edd-e01926ac4f050ee4\""
     },
     {
       "list": "kelee.lsr",
