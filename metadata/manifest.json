@@ -381,9 +381,9 @@
       "list": "mihomo.lsr",
       "url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/refs/heads/mihomo-ruleset/ads.mrs",
       "path": "mihomo/ads.mrs",
-      "sha256": "59ceaf4f55df0ab3eb845f361acf7e59efd4005d8f7bb65c181f2330a321309d",
-      "size": 877430,
-      "etag": "\"4692439c4565a969f8b230897d20ba400e780c3e6b48a9bb518417778597d645\""
+      "sha256": "bc24d4b4c6effbc197135d881ad68e59714b07b535a8289d064073ad837cb043",
+      "size": 863052,
+      "etag": "\"72e2ad7ebc11245e3f334913852b4d9dc342ae6aac881df582345e49447a7d97\""
     },
     {
       "list": "mihomo.lsr",
@@ -429,9 +429,9 @@
       "list": "mihomo.lsr",
       "url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/refs/heads/mihomo-ruleset/proxy.mrs",
       "path": "mihomo/proxy.mrs",
-      "sha256": "43537fbe2da00407c6dad6259860b39287b7fc5a4bcb7eff8603e8e4cb2504e5",
-      "size": 193138,
-      "etag": "\"d99aab99c9751bb5baaa3d883c74b24393c0764c33d5f9e71833eac18b78a6a2\""
+      "sha256": "96d35217837ff855a61614a624bb0cdbd2d39698919e9c61779c2170b73d67d2",
+      "size": 193347,
+      "etag": "\"5bc295ad67687464e20ee2571e5c9e005f33b41711f379e632a6a50b9efd5f39\""
     },
     {
       "list": "png.lsr",
