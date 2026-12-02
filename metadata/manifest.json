@@ -53,9 +53,9 @@
       "list": "geo.lsr",
       "url": "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geosite.dat",
       "path": "geo/geosite.dat",
-      "sha256": "946ca255ef542eeeb99eb9b5215a51a73b20007b3780b5bd8defac97a1bad0d2",
-      "size": 4353819,
-      "etag": "W/\"426f1b-0b5e76b4519d7bd0\""
+      "sha256": "914d35ee8b753bf9d752219b158fa0e5938826a109cbf7f17c52d5e7a716d1a4",
+      "size": 4354462,
+      "etag": "W/\"42719e-98f11c02ee23fddf\""
     },
     {
       "list": "kelee.lsr",
@@ -429,9 +429,9 @@
       "list": "mihomo.lsr",
       "url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/refs/heads/mihomo-ruleset/proxy.mrs",
       "path": "mihomo/proxy.mrs",
-      "sha256": "96d35217837ff855a61614a624bb0cdbd2d39698919e9c61779c2170b73d67d2",
-      "size": 193347,
-      "etag": "\"5bc295ad67687464e20ee2571e5c9e005f33b41711f379e632a6a50b9efd5f39\""
+      "sha256": "f05e00474e3b621aba0e371a898cb72820222247b652869a358fad4d2d9c03f0",
+      "size": 188569,
+      "etag": "\"99720e74a397c78c84d303378be23b1dee7df66c0ddee345f91c320fef6b9cbe\""
     },
     {
       "list": "png.lsr",
