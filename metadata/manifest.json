@@ -5,9 +5,9 @@
       "list": "ad.lsr",
       "url": "https://raw.githubusercontent.com/Repcz/Tool/refs/heads/X/Egern/Rules/Ads_AWAvenue.yaml",
       "path": "ad/Ads_AWAvenue.yaml",
-      "sha256": "1356e5338f365c284884325e9da4b21003a109198a023ae823e62642429558e0",
-      "size": 24293,
-      "etag": "\"ffec333d4c484fcca5a7fe61ec4b19216ccf5883b9e8726541783b9efa221d59\""
+      "sha256": "cba7b92952a015dd3cb40fa06a87ee79d5c64b9c639f48fe6d54fb5ccaaf168b",
+      "size": 24271,
+      "etag": "\"760f95574795f92bb524c8f2bd7f1633b365b68300ae574136b7a447c63ebb14\""
     },
     {
       "list": "ad.lsr",
@@ -53,9 +53,9 @@
       "list": "geo.lsr",
       "url": "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geosite.dat",
       "path": "geo/geosite.dat",
-      "sha256": "914d35ee8b753bf9d752219b158fa0e5938826a109cbf7f17c52d5e7a716d1a4",
-      "size": 4354462,
-      "etag": "W/\"42719e-98f11c02ee23fddf\""
+      "sha256": "b17bad0a2b2a46d9cab7de45327a73e81aca9e362faf7c44c1430704acba86e3",
+      "size": 4370347,
+      "etag": "W/\"42afab-ee05ee445a5e1eba\""
     },
     {
       "list": "kelee.lsr",
@@ -429,9 +429,9 @@
       "list": "mihomo.lsr",
       "url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/refs/heads/mihomo-ruleset/proxy.mrs",
       "path": "mihomo/proxy.mrs",
-      "sha256": "f05e00474e3b621aba0e371a898cb72820222247b652869a358fad4d2d9c03f0",
-      "size": 188569,
-      "etag": "\"99720e74a397c78c84d303378be23b1dee7df66c0ddee345f91c320fef6b9cbe\""
+      "sha256": "d03ec1590e99a6163d4a8668de6a12dbc4506b667e8bcf58e5bee19c6884d9a3",
+      "size": 188398,
+      "etag": "\"3c5590bd0aebac6317d94edefeefe51279fb98846d116c30d613f8e6edc3d413\""
     },
     {
       "list": "png.lsr",
