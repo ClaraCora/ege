@@ -53,9 +53,9 @@
       "list": "geo.lsr",
       "url": "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geosite.dat",
       "path": "geo/geosite.dat",
-      "sha256": "f402a9bbbb6de7a1dc3db1fd60f3b78f5f15e974f1d64085ff9e88ac93b98a68",
+      "sha256": "2c32b3a1d6005b315807a16eef9a12dae148a472658d9954e675edd216ca2002",
       "size": 4372649,
-      "etag": "W/\"42b8a9-bfb4ae76c2d1552a\""
+      "etag": "W/\"42b8a9-debfdb7c663b79fe\""
     },
     {
       "list": "kelee.lsr",
