@@ -37,25 +37,25 @@
       "list": "geo.lsr",
       "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/country.mmdb",
       "path": "geo/country.mmdb",
-      "sha256": "507da9bf6396e9f88458bf8cd1d87bfba9bc34c10e50095ed82e46f493bb095a",
-      "size": 7583569,
-      "etag": "W/\"73b751-d20eba41da734c03\""
+      "sha256": "c03dce77031b24ae3fe1aa1c2206cedf8cbbbd0b563002f6e83f71d72a8584aa",
+      "size": 7653832,
+      "etag": "W/\"74c9c8-b6d7a17f346e75b5\""
     },
     {
       "list": "geo.lsr",
       "url": "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geoip.dat",
       "path": "geo/geoip.dat",
-      "sha256": "ac3e7bb90566c300e97c7f24028636391726958ee0d566410d7db27310517f68",
-      "size": 16427050,
-      "etag": "W/\"faa82a-6d6d5e9f29207e90\""
+      "sha256": "51f2d65dc6427334235b09e1477963c087241d25f0c16bbf9da744d1f4b51013",
+      "size": 16644992,
+      "etag": "W/\"fdfb80-dc654b66cfdd0f35\""
     },
     {
       "list": "geo.lsr",
       "url": "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geosite.dat",
       "path": "geo/geosite.dat",
-      "sha256": "b4a0b15a3f66de28a7f8f6c7bc58e2009c2497b324e6ab853483613b286ce2b8",
-      "size": 4373502,
-      "etag": "W/\"42bbfe-9c0e2cc3c896bcdc\""
+      "sha256": "abd006f37ee36c8fb3c3ea0b6ca1c5770a641798c1e38775cf5886942ed43d7f",
+      "size": 4375397,
+      "etag": "W/\"42c365-31117261f57adc31\""
     },
     {
       "list": "kelee.lsr",
@@ -381,9 +381,9 @@
       "list": "mihomo.lsr",
       "url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/refs/heads/mihomo-ruleset/ads.mrs",
       "path": "mihomo/ads.mrs",
-      "sha256": "912bb9a63cd59f49a66ea22a8ed8a3d7234025a2990ef893df54cef832555f7f",
-      "size": 877229,
-      "etag": "\"4338099a2412e1f0980a6263e3a2daafa7e2995013bf04b217fccf10154c390b\""
+      "sha256": "397bbf13f953f121c4a48fcd8a292f3dc3aaf541e849520a41daa5c3071d7c66",
+      "size": 885459,
+      "etag": "\"4a8399f93b7c07f576cc79116028188f68483885fd9bad7cc33ca28c0dcfd768\""
     },
     {
       "list": "mihomo.lsr",
@@ -429,9 +429,9 @@
       "list": "mihomo.lsr",
       "url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/refs/heads/mihomo-ruleset/proxy.mrs",
       "path": "mihomo/proxy.mrs",
-      "sha256": "28e9135963534bafaf9055e1a12984ee105f3184b4673e8eee4ae49082ab5ef3",
-      "size": 188734,
-      "etag": "\"f9cf82f944e6038db6823de1cb5050e215d62d67b8267fe2d9aa753bee943147\""
+      "sha256": "95e440ba8e4dcee31e7c7cd5ce39f8f8be0efaaeecadc5f8625b5faf44db3da2",
+      "size": 188598,
+      "etag": "\"1d63cc0f173cf268224e650e2cf75749a7ddc6fe712b708773ff942031dce5c5\""
     },
     {
       "list": "png.lsr",
