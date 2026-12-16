@@ -21,9 +21,9 @@
       "list": "ad.lsr",
       "url": "https://adrules.top/adrules.list",
       "path": "ad/adrules.list",
-      "sha256": "9178f4b47464cbb94fef5f041f355e022da3661ae4c0103e5533e3d513331dda",
-      "size": 7965507,
-      "etag": "\"cfe14a37ea0f2e6ba77385430d0e4091\""
+      "sha256": "1caaaca89f0e4e567308e668c4e363ebac8c82f0d473a19dd3b136fe307aaf23",
+      "size": 7971660,
+      "etag": "\"b427cf6e257331cbefd9684a654f5f5e\""
     },
     {
       "list": "geo.lsr",
@@ -37,9 +37,9 @@
       "list": "geo.lsr",
       "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/country.mmdb",
       "path": "geo/country.mmdb",
-      "sha256": "c03dce77031b24ae3fe1aa1c2206cedf8cbbbd0b563002f6e83f71d72a8584aa",
-      "size": 7653832,
-      "etag": "W/\"74c9c8-b6d7a17f346e75b5\""
+      "sha256": "507da9bf6396e9f88458bf8cd1d87bfba9bc34c10e50095ed82e46f493bb095a",
+      "size": 7583569,
+      "etag": "W/\"73b751-d20eba41da734c03\""
     },
     {
       "list": "geo.lsr",
@@ -53,9 +53,9 @@
       "list": "geo.lsr",
       "url": "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geosite.dat",
       "path": "geo/geosite.dat",
-      "sha256": "27cebd5445480953eabaf766e267df7c317eb2dfd8838822d55d778d1ad19252",
-      "size": 4376587,
-      "etag": "W/\"42c80b-0c3505d57105b2ed\""
+      "sha256": "d10e819c1c3dfa4c48d5101023bd3a6d38a2c6b749db4112e615af1e7b90c610",
+      "size": 4376687,
+      "etag": "W/\"42c86f-980e68c5247a9c96\""
     },
     {
       "list": "kelee.lsr",
