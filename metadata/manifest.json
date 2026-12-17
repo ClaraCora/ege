@@ -21,25 +21,25 @@
       "list": "ad.lsr",
       "url": "https://adrules.top/adrules.list",
       "path": "ad/adrules.list",
-      "sha256": "1caaaca89f0e4e567308e668c4e363ebac8c82f0d473a19dd3b136fe307aaf23",
-      "size": 7971660,
-      "etag": "\"b427cf6e257331cbefd9684a654f5f5e\""
+      "sha256": "371b8d31c218cc26a72a310a3823a86252c61ff12ea1fd78e4bfc0fd89b32aa5",
+      "size": 7977575,
+      "etag": "\"05354149638b0d3a6f7ebcb7d9a74de6\""
     },
     {
       "list": "geo.lsr",
       "url": "https://gh-proxy.org/https://github.com/xishang0128/geoip/releases/download/latest/GeoLite2-ASN.mmdb",
       "path": "geo/GeoLite2-ASN.mmdb",
-      "sha256": "e8cede591d160c88646a255db7f25da9088bbc9fcf8a3301425e375da07f462b",
-      "size": 9076527,
-      "etag": "\"0x8DF56B47B0B4BDB\""
+      "sha256": "f539e23a2dfedeecfafe85b188fe22e647352dd3760f469d709f3ce2e7f2ea8e",
+      "size": 9112934,
+      "etag": "\"0x8DF5BF09F741EA2\""
     },
     {
       "list": "geo.lsr",
       "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/country.mmdb",
       "path": "geo/country.mmdb",
-      "sha256": "507da9bf6396e9f88458bf8cd1d87bfba9bc34c10e50095ed82e46f493bb095a",
-      "size": 7583569,
-      "etag": "W/\"73b751-d20eba41da734c03\""
+      "sha256": "5f1f154a7e42033876932006ecec6439569d021de000c7e00a6d32a7b7514cd9",
+      "size": 7651972,
+      "etag": "W/\"74c284-0973074d25c8ff97\""
     },
     {
       "list": "geo.lsr",
@@ -53,9 +53,9 @@
       "list": "geo.lsr",
       "url": "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geosite.dat",
       "path": "geo/geosite.dat",
-      "sha256": "d10e819c1c3dfa4c48d5101023bd3a6d38a2c6b749db4112e615af1e7b90c610",
-      "size": 4376687,
-      "etag": "W/\"42c86f-980e68c5247a9c96\""
+      "sha256": "565d7c61d6b9c2510de96df7676641859f8741244ef6288b07282d7d6d37a9ba",
+      "size": 4376847,
+      "etag": "W/\"42c90f-855ee87cdeeeda4c\""
     },
     {
       "list": "kelee.lsr",
