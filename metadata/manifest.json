@@ -21,9 +21,9 @@
       "list": "ad.lsr",
       "url": "https://adrules.top/adrules.list",
       "path": "ad/adrules.list",
-      "sha256": "6944a469047ed22c0ea45631d8c50de497062c17834e82e3b21cbf213db70536",
-      "size": 8044347,
-      "etag": "\"adb28c31fe2ae02ebeddf56c4e515e93\""
+      "sha256": "67a9aaa713b357a8dfc108e7d0043e4be7ea4b76d0afab7abc4bc8da8cafbe86",
+      "size": 8052421,
+      "etag": "\"2ae96d81b3c1905ed29a4d77c39f06ea\""
     },
     {
       "list": "geo.lsr",
