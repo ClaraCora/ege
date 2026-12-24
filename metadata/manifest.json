@@ -21,9 +21,9 @@
       "list": "ad.lsr",
       "url": "https://adrules.top/adrules.list",
       "path": "ad/adrules.list",
-      "sha256": "1ef53da500d83425b9f185522a547568ca7ef0807c4e6129259806b523a63e9b",
-      "size": 8054543,
-      "etag": "\"f061b813dcbb32e711ba11795697dd49\""
+      "sha256": "4cef98aa339e12f5096767b2480a81006904c8f033996997c9ee4f7ac59bf47b",
+      "size": 8058872,
+      "etag": "\"d41edbdcbafafb7555ec8d419005bf3f\""
     },
     {
       "list": "geo.lsr",
@@ -45,17 +45,17 @@
       "list": "geo.lsr",
       "url": "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geoip.dat",
       "path": "geo/geoip.dat",
-      "sha256": "ccffaf79d3d76e0474ebdf5c9abc33cd6912f68a22898abddf32c8c063f0eeef",
-      "size": 16694876,
-      "etag": "W/\"febe5c-113d1461f00e0a05\""
+      "sha256": "ee2eef2e340ee28729eb2a81929e20fc4662a98151f893f1a04bf4b275606ffc",
+      "size": 16857557,
+      "etag": "W/\"10139d5-778a46abf9f02fa1\""
     },
     {
       "list": "geo.lsr",
       "url": "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geosite.dat",
       "path": "geo/geosite.dat",
-      "sha256": "c32904b5fd6c7b5075ff49991ae6501462195e2c2f5976282b029c52431fa193",
-      "size": 4378050,
-      "etag": "W/\"42cdc2-4a877a75941ce853\""
+      "sha256": "a0340dbd1c875b0fe646a20acbe6d39d480e2dfa875456dcd07a78f9d490b920",
+      "size": 4378243,
+      "etag": "W/\"42ce83-65b778b8a9dcfff7\""
     },
     {
       "list": "kelee.lsr",
@@ -429,9 +429,9 @@
       "list": "mihomo.lsr",
       "url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/refs/heads/mihomo-ruleset/proxy.mrs",
       "path": "mihomo/proxy.mrs",
-      "sha256": "9c11c6977f9abc652b54d49edeca7cccabb87664d6edce1fa6a0bb2076d5112f",
-      "size": 188982,
-      "etag": "\"83ec49cd637b860f627ca76763ab8234a881e7169d56b32def22c0f6e61768c2\""
+      "sha256": "4053287650b67fcb1b25f8f99578dad1bbda7aed4867fec871b504ca51bc88f8",
+      "size": 188862,
+      "etag": "\"9db4a73a9bea6caed44db6522bd35852eb2088930378227eb1641ce0e6381ffc\""
     },
     {
       "list": "png.lsr",
