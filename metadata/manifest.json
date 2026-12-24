@@ -21,25 +21,25 @@
       "list": "ad.lsr",
       "url": "https://adrules.top/adrules.list",
       "path": "ad/adrules.list",
-      "sha256": "722fc182de3af21bf26751447f510a750ee97752bf4a80e7a06bdcb3d28a1b73",
-      "size": 8046306,
-      "etag": "\"2c2a3f4dc3b90b717f3c20142fb4d28c\""
+      "sha256": "1ef53da500d83425b9f185522a547568ca7ef0807c4e6129259806b523a63e9b",
+      "size": 8054543,
+      "etag": "\"f061b813dcbb32e711ba11795697dd49\""
     },
     {
       "list": "geo.lsr",
       "url": "https://gh-proxy.org/https://github.com/xishang0128/geoip/releases/download/latest/GeoLite2-ASN.mmdb",
       "path": "geo/GeoLite2-ASN.mmdb",
-      "sha256": "f539e23a2dfedeecfafe85b188fe22e647352dd3760f469d709f3ce2e7f2ea8e",
-      "size": 9112934,
-      "etag": "\"0x8DF5BF09F741EA2\""
+      "sha256": "397f7c0549849a70463779c0710aa17c098ab705d98d0231f97e4cf4127a88c8",
+      "size": 9094343,
+      "etag": "\"0x8DF6172D68AF8A2\""
     },
     {
       "list": "geo.lsr",
       "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/country.mmdb",
       "path": "geo/country.mmdb",
-      "sha256": "5f1f154a7e42033876932006ecec6439569d021de000c7e00a6d32a7b7514cd9",
-      "size": 7651972,
-      "etag": "W/\"74c284-0973074d25c8ff97\""
+      "sha256": "fded1433834a974a398e7c8f2841246df152badbbb69264e4c14b24b98a63a66",
+      "size": 7663924,
+      "etag": "W/\"74f134-30ebd3bad1c8ecc1\""
     },
     {
       "list": "geo.lsr",
@@ -381,9 +381,9 @@
       "list": "mihomo.lsr",
       "url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/refs/heads/mihomo-ruleset/ads.mrs",
       "path": "mihomo/ads.mrs",
-      "sha256": "eb882f7892df055b386a0761670727b6a26f095d098ee0ed7d2022fe8b1774d7",
-      "size": 885680,
-      "etag": "\"0812e9224c92ff26bd8a0b2e07e7369e0f648aa3d189cf5a1ba0ddca01ccc77c\""
+      "sha256": "6bdd44c61298647d4462d5a5e8fc508194332e08db4cff0b91d7e55a102e6fc8",
+      "size": 893518,
+      "etag": "\"9aee175f06d182d38bcde5ce40582e11c915f68508730ca5897d4daec26a6cda\""
     },
     {
       "list": "mihomo.lsr",
