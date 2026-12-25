@@ -21,9 +21,9 @@
       "list": "ad.lsr",
       "url": "https://adrules.top/adrules.list",
       "path": "ad/adrules.list",
-      "sha256": "4cef98aa339e12f5096767b2480a81006904c8f033996997c9ee4f7ac59bf47b",
-      "size": 8058872,
-      "etag": "\"d41edbdcbafafb7555ec8d419005bf3f\""
+      "sha256": "6aee3e0554dac5312e077fb4f5d513890719d30f190082108c11949134950fdf",
+      "size": 8066799,
+      "etag": "\"8c1b9790e81d72f170db1fa0ac8bf493\""
     },
     {
       "list": "geo.lsr",
@@ -53,9 +53,9 @@
       "list": "geo.lsr",
       "url": "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geosite.dat",
       "path": "geo/geosite.dat",
-      "sha256": "a0340dbd1c875b0fe646a20acbe6d39d480e2dfa875456dcd07a78f9d490b920",
-      "size": 4378243,
-      "etag": "W/\"42ce83-65b778b8a9dcfff7\""
+      "sha256": "d2102ff074f10e8ebdd5d53e34af7c75a72cb1226ae041427e129c43f49eae67",
+      "size": 4395398,
+      "etag": "W/\"431186-370a2c1d2d38c5fe\""
     },
     {
       "list": "kelee.lsr",
@@ -63,7 +63,9 @@
       "path": "kelee/AI.lsr",
       "sha256": "90c2c5ccb950f885ef5e70c1f600fbd6db9e9764915b8285b4bac338ababf841",
       "size": 9589,
-      "etag": "\"570a312eab6c7c9007b35db28faf77b6\""
+      "etag": "\"570a312eab6c7c9007b35db28faf77b6\"",
+      "status": "cached",
+      "download_error": "download failed for https://kelee.one/Tool/Loon/Lsr/AI.lsr: <urlopen error [Errno -5] No address associated with hostname>"
     },
     {
       "list": "kelee.lsr",
@@ -231,7 +233,9 @@
       "path": "kelee/SpeedtestInternational.lsr",
       "sha256": "5a624798c0295ecdaf3b3a8339776a8433027fe6d4bccaa265da3c1f45621d1f",
       "size": 631927,
-      "etag": "\"da39878c0335653c272a429f55f7b40f\""
+      "etag": "\"da39878c0335653c272a429f55f7b40f\"",
+      "status": "cached",
+      "download_error": "download failed for https://kelee.one/Tool/Loon/Lsr/SpeedtestInternational.lsr: <urlopen error [Errno -5] No address associated with hostname>"
     },
     {
       "list": "kelee.lsr",
