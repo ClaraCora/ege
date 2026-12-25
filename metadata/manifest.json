@@ -21,9 +21,9 @@
       "list": "ad.lsr",
       "url": "https://adrules.top/adrules.list",
       "path": "ad/adrules.list",
-      "sha256": "6aee3e0554dac5312e077fb4f5d513890719d30f190082108c11949134950fdf",
-      "size": 8066799,
-      "etag": "\"8c1b9790e81d72f170db1fa0ac8bf493\""
+      "sha256": "b11b95327cff3f7c06a640ca29519374e4c3df7c4a8cab8f7d88f052eb6ee128",
+      "size": 8071568,
+      "etag": "\"06e8a6ed8b388ffb84dfc48f446be1db\""
     },
     {
       "list": "geo.lsr",
@@ -63,9 +63,7 @@
       "path": "kelee/AI.lsr",
       "sha256": "90c2c5ccb950f885ef5e70c1f600fbd6db9e9764915b8285b4bac338ababf841",
       "size": 9589,
-      "etag": "\"570a312eab6c7c9007b35db28faf77b6\"",
-      "status": "cached",
-      "download_error": "download failed for https://kelee.one/Tool/Loon/Lsr/AI.lsr: <urlopen error [Errno -5] No address associated with hostname>"
+      "etag": "\"570a312eab6c7c9007b35db28faf77b6\""
     },
     {
       "list": "kelee.lsr",
@@ -233,9 +231,7 @@
       "path": "kelee/SpeedtestInternational.lsr",
       "sha256": "5a624798c0295ecdaf3b3a8339776a8433027fe6d4bccaa265da3c1f45621d1f",
       "size": 631927,
-      "etag": "\"da39878c0335653c272a429f55f7b40f\"",
-      "status": "cached",
-      "download_error": "download failed for https://kelee.one/Tool/Loon/Lsr/SpeedtestInternational.lsr: <urlopen error [Errno -5] No address associated with hostname>"
+      "etag": "\"da39878c0335653c272a429f55f7b40f\""
     },
     {
       "list": "kelee.lsr",
