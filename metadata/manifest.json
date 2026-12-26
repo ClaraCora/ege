@@ -5,9 +5,9 @@
       "list": "ad.lsr",
       "url": "https://raw.githubusercontent.com/Repcz/Tool/refs/heads/X/Egern/Rules/Ads_AWAvenue.yaml",
       "path": "ad/Ads_AWAvenue.yaml",
-      "sha256": "cba7b92952a015dd3cb40fa06a87ee79d5c64b9c639f48fe6d54fb5ccaaf168b",
-      "size": 24271,
-      "etag": "\"760f95574795f92bb524c8f2bd7f1633b365b68300ae574136b7a447c63ebb14\""
+      "sha256": "9d1e7667265d3206d041f067833c68b275ece6acac46e3ddc8513ae286732060",
+      "size": 24594,
+      "etag": "\"7f7527ea73d7a171e261f2afa8c4cbde2343a0e84246033e004dd9087f0cd1c0\""
     },
     {
       "list": "ad.lsr",
@@ -21,9 +21,9 @@
       "list": "ad.lsr",
       "url": "https://adrules.top/adrules.list",
       "path": "ad/adrules.list",
-      "sha256": "107392a12daa9e16bd074190091b4674faf3d3b65afff98201b39d604967464b",
-      "size": 8057770,
-      "etag": "\"f5e1a47866ade9e47a6094b1a5b717ea\""
+      "sha256": "b3d2caf5145d284771bbbabc06fec6d552dbf81822de71b7f65f7f72b92d4232",
+      "size": 8062293,
+      "etag": "\"837dbb2bdd98035240f0f782380c468f\""
     },
     {
       "list": "geo.lsr",
@@ -447,9 +447,7 @@
       "path": "png/AI.png",
       "sha256": "dea91e9e528c7f32e7bb7c4d390be6a0b8b65a89ff9d6d5e764e2c318201f98f",
       "size": 9818,
-      "etag": "\"70211649147742652f29a3910b2b082b950528c98287d5b6da84637dad944d72\"",
-      "status": "cached",
-      "download_error": "download failed for https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/AI.png: HTTP 503"
+      "etag": "\"70211649147742652f29a3910b2b082b950528c98287d5b6da84637dad944d72\""
     },
     {
       "list": "png.lsr",
@@ -481,9 +479,7 @@
       "path": "png/ChatGPT.png",
       "sha256": "2779f53f26cda315cc5624de87c51e51e6598210674875dce5271ef2a2d91691",
       "size": 20153,
-      "etag": "\"3413faae9a658257f6f79ee5b94ecc9a91e9f3e24c41003fc070341882d2683e\"",
-      "status": "cached",
-      "download_error": "download failed for https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/ChatGPT.png: HTTP 503"
+      "etag": "\"3413faae9a658257f6f79ee5b94ecc9a91e9f3e24c41003fc070341882d2683e\""
     },
     {
       "list": "png.lsr",
@@ -491,9 +487,7 @@
       "path": "png/China.png",
       "sha256": "105954406317babeefb5f3a7b5857ac4c797c1c4423a365eb6d2e8caa52d50c1",
       "size": 11563,
-      "etag": "\"6d00ea1229e83fe154ac01beb6cb61498d22e8fc65a3ec1f9e1f457399d45f02\"",
-      "status": "cached",
-      "download_error": "download failed for https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/China.png: HTTP 503"
+      "etag": "\"6d00ea1229e83fe154ac01beb6cb61498d22e8fc65a3ec1f9e1f457399d45f02\""
     },
     {
       "list": "png.lsr",
@@ -757,9 +751,7 @@
       "path": "png/TikTok-27034e11.png",
       "sha256": "a60f7e5520fc58e894b7dbc596972787c1d1403ee1251cee1cad700c0847c587",
       "size": 8365,
-      "etag": "\"5b1ca9c98a1185af00b4d9bc81b67aa975246c806930b25a83f65a211336f76a\"",
-      "status": "cached",
-      "download_error": "download failed for https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png: HTTP 503"
+      "etag": "\"5b1ca9c98a1185af00b4d9bc81b67aa975246c806930b25a83f65a211336f76a\""
     },
     {
       "list": "png.lsr",
