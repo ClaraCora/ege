@@ -5,9 +5,9 @@
       "list": "ad.lsr",
       "url": "https://raw.githubusercontent.com/Repcz/Tool/refs/heads/X/Egern/Rules/Ads_AWAvenue.yaml",
       "path": "ad/Ads_AWAvenue.yaml",
-      "sha256": "9d1e7667265d3206d041f067833c68b275ece6acac46e3ddc8513ae286732060",
-      "size": 24594,
-      "etag": "\"7f7527ea73d7a171e261f2afa8c4cbde2343a0e84246033e004dd9087f0cd1c0\""
+      "sha256": "3c105b793edd4e561b241cf8fe2bed46b21e157c1718e390c543cb919b3eba8a",
+      "size": 25068,
+      "etag": "\"56ddbdff92a1ef40cafa7a333aa370c2dfbdf3129db1459281f6b9e087302b34\""
     },
     {
       "list": "ad.lsr",
@@ -21,9 +21,9 @@
       "list": "ad.lsr",
       "url": "https://adrules.top/adrules.list",
       "path": "ad/adrules.list",
-      "sha256": "f2e0b0794674517569dfed504638472398ba0b81fb1eb59bb23bef79bef388d2",
-      "size": 8173987,
-      "etag": "\"e4074e632923757ecff85dc860c43767\""
+      "sha256": "cf3b5b861e90bc940bf8cfb30f5942bee8174604a498e7059df43263cd177cb9",
+      "size": 8161402,
+      "etag": "\"db89ea0ad4dee16ec3c5e238543e2148\""
     },
     {
       "list": "geo.lsr",
