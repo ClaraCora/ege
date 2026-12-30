@@ -21,9 +21,9 @@
       "list": "ad.lsr",
       "url": "https://adrules.top/adrules.list",
       "path": "ad/adrules.list",
-      "sha256": "cf3b5b861e90bc940bf8cfb30f5942bee8174604a498e7059df43263cd177cb9",
-      "size": 8161402,
-      "etag": "\"db89ea0ad4dee16ec3c5e238543e2148\""
+      "sha256": "141fbbc3b176e419f83cca5ce624080d4fe76a6fde0810cd30604c2a4c0e8ceb",
+      "size": 8169696,
+      "etag": "\"12939e5b27e8091d01d86d6bddbb2bc9\""
     },
     {
       "list": "geo.lsr",
@@ -381,9 +381,9 @@
       "list": "mihomo.lsr",
       "url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/refs/heads/mihomo-ruleset/ads.mrs",
       "path": "mihomo/ads.mrs",
-      "sha256": "629fcf79835f45416b1df9a2d27089f744fcfd66082cd113cefc6e46e8260b39",
-      "size": 898345,
-      "etag": "\"4d8f57279f9e56a1def9a83407f2235ab2875a42c6485c77b4d924c2f2da512b\""
+      "sha256": "fbb4c43255dcecd229a66616befd6c7b76cad13a2fdc062af10a739a5b71561b",
+      "size": 912688,
+      "etag": "\"550bfa3318527f425764cfd675013523a0cc138c57609a0c1147cc9c5f518d07\""
     },
     {
       "list": "mihomo.lsr",
@@ -429,9 +429,9 @@
       "list": "mihomo.lsr",
       "url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/refs/heads/mihomo-ruleset/proxy.mrs",
       "path": "mihomo/proxy.mrs",
-      "sha256": "1b47ea91118ea7f8d37049fb77e9f7b0028fbb4de3c754ea00cbec4fea33886c",
-      "size": 189143,
-      "etag": "\"41680e7292b4b343931da76d0f1d4167742a822644b0a108935309b9974bf84e\""
+      "sha256": "b572dfc13629f23658eba66a8f38f19eb8accefc72ad302f59c013548c6c8451",
+      "size": 189094,
+      "etag": "\"50edd2fd7ec0f8ee0ee45cc9c41b4a0025ccec65f012e3dc2b012f9cb4fe614a\""
     },
     {
       "list": "png.lsr",
