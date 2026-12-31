@@ -21,17 +21,17 @@
       "list": "ad.lsr",
       "url": "https://adrules.top/adrules.list",
       "path": "ad/adrules.list",
-      "sha256": "d3750a18b42578c56ec70c3ac3243fafe734d191f6a1993537f680c9bf8f43ab",
-      "size": 8174753,
-      "etag": "\"10dcc1bebbeca3ce983654f5ce695f9b\""
+      "sha256": "01c34534aea9019b1a046574ab6cdc08c20282953f07cf27637062703c39d90f",
+      "size": 8183242,
+      "etag": "\"d9fe43ff4688b23897f0132290d0089b\""
     },
     {
       "list": "geo.lsr",
       "url": "https://gh-proxy.org/https://github.com/xishang0128/geoip/releases/download/latest/GeoLite2-ASN.mmdb",
       "path": "geo/GeoLite2-ASN.mmdb",
-      "sha256": "397f7c0549849a70463779c0710aa17c098ab705d98d0231f97e4cf4127a88c8",
-      "size": 9094343,
-      "etag": "\"0x8DF6172D68AF8A2\""
+      "sha256": "8c2fab6845edd8486fbfa80f62b79a19b39277f66a315a9d9b8be5c6747f7a36",
+      "size": 9099868,
+      "etag": "\"0x8DF66F419CDAF98\""
     },
     {
       "list": "geo.lsr",
@@ -429,9 +429,9 @@
       "list": "mihomo.lsr",
       "url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/refs/heads/mihomo-ruleset/proxy.mrs",
       "path": "mihomo/proxy.mrs",
-      "sha256": "b572dfc13629f23658eba66a8f38f19eb8accefc72ad302f59c013548c6c8451",
-      "size": 189094,
-      "etag": "\"50edd2fd7ec0f8ee0ee45cc9c41b4a0025ccec65f012e3dc2b012f9cb4fe614a\""
+      "sha256": "8bc01f9b0e3f6e1c24bb93964fd22281de5452bc05480d6d2aad370024c99602",
+      "size": 189181,
+      "etag": "\"665e7193e9b2192c433ee63adaf4f150d72067cad2221302f7ec4d43c8b6e2a7\""
     },
     {
       "list": "png.lsr",
