@@ -5,9 +5,9 @@
       "list": "ad.lsr",
       "url": "https://raw.githubusercontent.com/Repcz/Tool/refs/heads/X/Egern/Rules/Ads_AWAvenue.yaml",
       "path": "ad/Ads_AWAvenue.yaml",
-      "sha256": "3c105b793edd4e561b241cf8fe2bed46b21e157c1718e390c543cb919b3eba8a",
-      "size": 25068,
-      "etag": "\"56ddbdff92a1ef40cafa7a333aa370c2dfbdf3129db1459281f6b9e087302b34\""
+      "sha256": "b51da8fe1783a92826c147ea8c0a7cd63694e80a60e4c74c1bf81dc5d335322c",
+      "size": 25320,
+      "etag": "\"696c85374a794eeb112b1dfbda0e25502aa2281312a2aac684630cb3cdf9cb6c\""
     },
     {
       "list": "ad.lsr",
@@ -21,9 +21,9 @@
       "list": "ad.lsr",
       "url": "https://adrules.top/adrules.list",
       "path": "ad/adrules.list",
-      "sha256": "01c34534aea9019b1a046574ab6cdc08c20282953f07cf27637062703c39d90f",
-      "size": 8183242,
-      "etag": "\"d9fe43ff4688b23897f0132290d0089b\""
+      "sha256": "0182096949aad467410b869389b7e25efb7a862af70c7c08d50e00435c4d5244",
+      "size": 8188336,
+      "etag": "\"c5794b18e2eee7635224e87699fab045\""
     },
     {
       "list": "geo.lsr",
@@ -37,25 +37,25 @@
       "list": "geo.lsr",
       "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/country.mmdb",
       "path": "geo/country.mmdb",
-      "sha256": "fded1433834a974a398e7c8f2841246df152badbbb69264e4c14b24b98a63a66",
-      "size": 7663924,
-      "etag": "W/\"74f134-30ebd3bad1c8ecc1\""
+      "sha256": "939abb7b487be8b3e84cc54fadddb2e794b76b73bc548817cb66e35292cfc2f5",
+      "size": 7671268,
+      "etag": "W/\"750de4-f9c9feee65d1dd54\""
     },
     {
       "list": "geo.lsr",
       "url": "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geoip.dat",
       "path": "geo/geoip.dat",
-      "sha256": "ee2eef2e340ee28729eb2a81929e20fc4662a98151f893f1a04bf4b275606ffc",
-      "size": 16857557,
-      "etag": "W/\"10139d5-778a46abf9f02fa1\""
+      "sha256": "3886f20a9b8bc0f3e0eddac56b400f6d2a8ea1b31a2537d59e9872ae7826070d",
+      "size": 16876236,
+      "etag": "W/\"10182cc-d0b19ae9fbdb18b1\""
     },
     {
       "list": "geo.lsr",
       "url": "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geosite.dat",
       "path": "geo/geosite.dat",
-      "sha256": "bec00d6af03846c07318a7c362887d69d08530c4ea14979049138381d24c8ece",
-      "size": 4403753,
-      "etag": "W/\"433229-2c6bbf1091bfc007\""
+      "sha256": "41d0d460a13dbd8f6f5089fecf03f3bf84a82ada050865ec053accb3356dfd84",
+      "size": 4404447,
+      "etag": "W/\"4334df-937b2b2f209a88fe\""
     },
     {
       "list": "kelee.lsr",
