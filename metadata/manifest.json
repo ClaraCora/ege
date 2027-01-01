@@ -21,9 +21,9 @@
       "list": "ad.lsr",
       "url": "https://adrules.top/adrules.list",
       "path": "ad/adrules.list",
-      "sha256": "67c9f841a8e36d14aa2302283fc43f5ff27448f8abe00c27a3a0809fdb48a39e",
-      "size": 8197664,
-      "etag": "\"f507e233ff9b1e11044ba80d1264a843\""
+      "sha256": "e364b4ee1bcee7e22cac994206147dbb2deb66e02ceb51934f710d05de5f8cf2",
+      "size": 8201748,
+      "etag": "\"e1b0f28fe07bb30a316f3467ec3511f1\""
     },
     {
       "list": "geo.lsr",
@@ -53,9 +53,9 @@
       "list": "geo.lsr",
       "url": "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geosite.dat",
       "path": "geo/geosite.dat",
-      "sha256": "41d0d460a13dbd8f6f5089fecf03f3bf84a82ada050865ec053accb3356dfd84",
-      "size": 4404447,
-      "etag": "W/\"4334df-937b2b2f209a88fe\""
+      "sha256": "5a8c5a5733c9589b94a93373842d430c219e0f7e050cd753c4db7629548bae68",
+      "size": 4410457,
+      "etag": "W/\"434c59-c7a6daaeabf5233c\""
     },
     {
       "list": "kelee.lsr",
